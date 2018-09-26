@@ -1,10 +1,10 @@
--ParsePDF Runbook & Flows
+# ParsePDF Runbook & Flows
 
 Within Outlook, simple mail rules trigger filtering
 
 ![](https://i.gyazo.com/2e064cc5ec459db6497aad6b0ad0e6f6.png)
 
-On emails identified as bills we're going to trigger the flow to detach PDF attachments, and create a blob with their contents. 
+The Flow watches the folder for emails identified as bills and then triggers the flow to detach PDF attachments, and create a blob with their contents. 
 
 ![](https://i.gyazo.com/e6a935bb4270a5494376081904f7f095.png)
 
