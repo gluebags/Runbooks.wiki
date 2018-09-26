@@ -24,4 +24,7 @@ Excel, PowerBI, Email etc
 
 ![](https://i.gyazo.com/51b90ec91abfea0fe4be02dc082f4700.png)
 
+The PowerShell Runbook is kept in sync with this repository's development branch through the automation account's source control in Azure. The original repository lives in GitLab
+
+![](https://i.gyazo.com/c5ae9b418bb571ecdad2514183a70183.png)
 
